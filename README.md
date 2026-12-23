@@ -4,6 +4,15 @@
 компьютер, течёт кран). **Python + PySide6 + SQLite**, методы теории принятия решений
 (AHP, взвешенная сумма, TOPSIS) и искусственный интеллект (scikit-learn).
 
+## Макет
+
+[Макет интерфейса в Figma](https://www.figma.com/design/r8Gwe8d6GJVIHwaQw3ZTdm/Campus-Help?node-id=0-1&p=f)
+
+## Авторы
+
+- Эмиль Мамедов: Frontend
+- Даниил Кухаренко: Backend
+
 ## Запуск
 
 ```bash
