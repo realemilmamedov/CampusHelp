@@ -24,7 +24,7 @@ python main.py
 База `campus.db` уже лежит в архиве; если её удалить, она создастся заново с примерами
 (16 пользователей, 106 заявок за сентябрь–ноябрь 2026).
 
-Тесты: `python -m unittest discover -s tests -v` (23 теста).
+Тесты: `python -m unittest discover -s tests -v` (30 тестов).
 
 ## Что умеет
 
@@ -54,6 +54,7 @@ app/ai_model.py         модели ИИ
 app/ui/                 интерфейс PySide6 (стили, виджеты, окна, страницы)
 data/ai_training.csv    обучающий набор ИИ
 data/test_sets/         3 тестовых набора для проверки ИИ
-tests/test_core.py      юнит-тесты
+tests/test_core.py      юнит-тесты базы, методов решений и ИИ
+tests/test_login_ui.py  тесты окна входа (QTest)
 docs/                   скриншоты
 ```
